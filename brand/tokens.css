@@ -1,0 +1,73 @@
+/* =========================================================
+   Dra. Claudenice Corrêa – tokens da identidade visual
+   Use estas variáveis em todo o site. Não invente cores novas.
+   ========================================================= */
+:root {
+  color-scheme: light;
+
+  /* ---------- Cores ---------- */
+  --blush:   #FBEFF1;  /* fundo principal (rosa-claro)                 */
+  --pink:    #F2CBD3;  /* rosa de apoio, superfícies e bordas suaves    */
+  --pink-2:  #F4D3DA;  /* variação do rosa de apoio                     */
+  --rose-lt: #F3C9D3;  /* rosé claro: textos/acentos sobre o vinho      */
+  --rose:    #B4506A;  /* rosé: letra cursiva, destaques, ícones        */
+  --rose-d:  #A9475C;  /* rosé escuro: hover                            */
+  --mid:     #8E3045;  /* vinho médio: palavra em itálico no título     */
+  --wine:    #6E2A33;  /* VINHO – cor da marca: títulos, botões, fundos */
+  --wine-d:  #4A1A22;  /* vinho escuro: gradientes                       */
+  --deep:    #2E0F15;  /* quase preto da marca: rodapé                  */
+  --ink:     #4A2228;  /* texto forte                                   */
+  --soft:    #7A4049;  /* texto corrido                                  */
+  --line:    #E7BFC8;  /* linhas e divisórias                           */
+  --gold:    #E8C989;  /* dourado: SÓ em detalhes pequenos (estrelinhas) */
+  --wa:      #25D366;  /* nunca usar: o botão de WhatsApp é vinho        */
+
+  /* Gradientes da marca */
+  --grad-wine: radial-gradient(80% 60% at 50% 45%, #9C4457 0%, rgba(156,68,87,0) 70%),
+               linear-gradient(165deg, #7A2F3A 0%, #4E1C25 100%);
+  --grad-blush: radial-gradient(120% 80% at 100% 0%, #F6DCE2 0%, rgba(246,220,226,0) 60%),
+                radial-gradient(90% 70% at 0% 100%, #F3D3DB 0%, rgba(243,211,219,0) 60%), #FBEFF1;
+
+  /* Vidro (cartões sobre foto – no lugar de degradê) */
+  --glass-bg: rgba(255,255,255,.80);
+  --glass-blur: 16px;
+  --glass-border: 1px solid rgba(255,255,255,.95);
+  --glass-wine: rgba(62,20,28,.74);
+
+  /* ---------- Tipografia ---------- */
+  /* Google Fonts:
+     https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Poppins:wght@300;400;500;600&display=swap */
+  --ser:  'Playfair Display', Georgia, serif;   /* títulos e palavras grandes em camada */
+  --scr:  'Great Vibes', cursive;               /* acento cursivo: 1 a 3 palavras, nunca frases */
+  --sans: 'Poppins', system-ui, sans-serif;     /* texto, botões, rótulos */
+
+  --fs-hero:    clamp(2.6rem, 6vw, 5.2rem);
+  --fs-h2:      clamp(2rem, 4.2vw, 3.6rem);
+  --fs-h3:      clamp(1.25rem, 2vw, 1.6rem);
+  --fs-body:    clamp(1rem, 1.1vw, 1.125rem);
+  --fs-small:   .875rem;
+  --fs-layer:   clamp(5rem, 16vw, 14rem);       /* palavra grande ATRÁS da doutora */
+  --fs-script:  clamp(2.6rem, 6vw, 5.5rem);
+
+  /* ---------- Espaço e forma ---------- */
+  --container: 1200px;
+  --gutter: clamp(20px, 4vw, 56px);
+  --section-y: clamp(80px, 12vw, 160px);
+  --radius-s: 14px;
+  --radius-m: 24px;
+  --radius-l: 36px;
+  --radius-pill: 999px;
+  --shadow-card: 0 24px 60px -24px rgba(78,28,37,.45);
+  --shadow-soft: 0 14px 34px -14px rgba(110,42,51,.35);
+
+  /* ---------- Movimento ---------- */
+  --ease: cubic-bezier(.22,1,.36,1);       /* padrão de toda a página */
+  --ease-in-out: cubic-bezier(.65,0,.35,1);
+  --dur-fast: .35s;
+  --dur: .8s;
+  --dur-slow: 1.4s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-fast: 0s; --dur: 0s; --dur-slow: 0s; }
+}
