@@ -39,6 +39,7 @@ Cada clique no WhatsApp envia `whatsapp_click` para `window.dataLayer`, com `uni
 - [ ] **Nota do Google**: a nota 5,0 (Pirapora) não é exibida até ser confirmada.
 - [ ] **Mais fotos da doutora**, de preferência em alta resolução. As atuais têm 900 px de largura.
 - [ ] **Foto do atendimento** (`img/dra-atendimento-*.webp`, seção "Tudo começa com uma boa avaliação"): confirmar o TCLE da paciente e se a doutora considera a cena avaliação, e não procedimento (o Art. 3º da Resolução CFO-196/2019 proíbe imagens do procedimento sendo realizado).
+- [ ] **Microagulhamento**: a imagem é um recorte de pele de outra foto do carrossel. Trocar quando houver uma própria, sem mostrar o procedimento sendo feito. A doutora precisa conferir os textos do Radiesse e do microagulhamento.
 - [ ] **Depoimentos**: só com autorização por escrito. A seção não existe.
 - [ ] **Casos** (seção 11C): o Lucas informou em 29/12/2026 que há autorização dos pacientes. Antes de publicar, a doutora precisa confirmar, caso a caso: TCLE assinado que inclua uso no site, tratamento feito por ela e já concluído, e o nome certo do tratamento (clareamento nos casos 1 e 2, preenchimento no 3).
 

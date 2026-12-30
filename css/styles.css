@@ -241,7 +241,7 @@ main:focus{outline:none}
 .proc .btn{margin-top:auto;translate:0 8px}
 .proc__txt p:not(.proc__tag){margin-bottom:14px}
 .hof__barra{position:relative;width:min(220px,50vw);height:1px;margin:28px auto 0;background:var(--rose)}
-.hof__barra i{position:absolute;inset:-1px 0;background:var(--rose-lt);transform:scaleX(var(--p,.125));transform-origin:left}
+.hof__barra i{position:absolute;inset:-1px 0;background:var(--rose-lt);transform:scaleX(var(--p,.111));transform-origin:left}
 @media(min-width:1000px) and (min-height:620px){
   .hof.preso{padding-block:0}
   .preso .hof__fundo{display:block}

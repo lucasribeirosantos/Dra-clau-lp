@@ -57,6 +57,7 @@ const PROC = {
   'bigode-chines-sulco-nasogeniano': ['procedimentos/preenchimento-olheiras.webp', { left: 243, top: 640, width: 412, height: 549 }],
   'preenchimento-labial-acido-hialuronico': ['procedimentos/skinbooster-hidratacao.webp'],
   'skinbooster-hidratacao': ['fundos/fundo-gel-acido-hialuronico.jpg', { left: 45, top: 0, width: 832, height: 1109 }],
+  'microagulhamento': ['procedimentos/toxina-botulinica-botox.webp', { left: 420, top: 560, width: 480, height: 640 }],
   'bioestimulador-de-colageno': ['procedimentos/bioestimulador-de-colageno.webp'],
   'rinomodelacao': ['procedimentos/rinomodelacao.webp'],
 };
